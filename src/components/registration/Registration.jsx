@@ -1,4 +1,4 @@
-import { IconArrowRight, IconMail } from "@tabler/icons-react";
+import { IconArrowRight, IconMail, IconCalendarEvent } from "@tabler/icons-react";
 
 export const Registration = ({ onOpenRegistration }) => {
   return (
@@ -13,6 +13,10 @@ export const Registration = ({ onOpenRegistration }) => {
             Заполните анкету участника хакатона по омиксным технологиям и ИИ. Поля, отмеченные
             звёздочкой, обязательны.
           </p>
+          <div className="registration-deadline">
+            <IconCalendarEvent aria-hidden="true" />
+            <span>Регистрация до <strong>22 сентября</strong></span>
+          </div>
           <button
             type="button"
             className="btn btn-primary registration-cta"

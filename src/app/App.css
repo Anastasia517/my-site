@@ -1835,6 +1835,36 @@ main > section + section,
   gap: 0.7rem;
 }
 
+.registration-deadline {
+  margin-top: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.85rem 1.2rem;
+  background: rgba(61, 220, 132, 0.08);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  color: var(--accent-soft);
+  font-weight: 500;
+}
+
+.registration-deadline svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  fill: none;
+  stroke: var(--accent-bright);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+.registration-deadline strong {
+  color: var(--accent-bright);
+  font-weight: 600;
+}
+
 .map-btn {
   flex: 1 1 8rem;
   padding: 0.7rem 1rem;
